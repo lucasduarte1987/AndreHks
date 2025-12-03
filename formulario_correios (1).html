@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Endereço - Correios</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f2f2f2; padding: 20px; }
+        .container { max-width: 500px; margin: auto; background: white; padding: 20px; border-radius: 10px; }
+        label { display: block; margin-top: 10px; font-weight: bold; }
+        input, select { width: 100%; padding: 10px; margin-top: 5px; border-radius: 5px; border: 1px solid #ccc; }
+        button {
+            width: 100%; padding: 12px; margin-top: 20px;
+            background-color: #ffcc00; border: none; cursor: pointer;
+            font-size: 16px; font-weight: bold; border-radius: 5px;
+        }
+        button:hover { background-color: #e6b800; }
+    </style>
+
+    <script>
+        function iniciarEntrega() {
+            alert("Seu endereço está salvo para envio. Após a compra liberaremos o código de rastreio.");
+            window.location.href = "https://linktr.ee/andre_hks_vip";
+        }
+    </script>
+</head>
+<body>
+
+<div class="container">
+    <h2>Endereço para Envio</h2>
+
+    <label>Nome Completo:</label>
+    <input type="text" required>
+
+    <label>CEP:</label>
+    <input type="text" required>
+
+    <label>Rua:</label>
+    <input type="text" required>
+
+    <label>Número:</label>
+    <input type="text" required>
+
+    <label>Bairro:</label>
+    <input type="text" required>
+
+    <label>Cidade:</label>
+    <input type="text" required>
+
+    <label>Estado:</label>
+    <select required>
+        <option value="">Selecione</option>
+        <option>AC</option><option>AL</option><option>AP</option><option>AM</option>
+        <option>BA</option><option>CE</option><option>DF</option><option>ES</option>
+        <option>GO</option><option>MA</option><option>MT</option><option>MS</option>
+        <option>MG</option><option>PA</option><option>PB</option><option>PR</option>
+        <option>PE</option><option>PI</option><option>RJ</option><option>RN</option>
+        <option>RS</option><option>RO</option><option>RR</option><option>SC</option>
+        <option>SP</option><option>SE</option><option>TO</option>
+    </select>
+
+    <label>Complemento (opcional):</label>
+    <input type="text">
+
+    <button onclick="iniciarEntrega()">Iniciar Entrega</button>
+</div>
+
+</body>
+</html>
